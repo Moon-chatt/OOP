@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AirportDomain/AirportDomain.csproj" />
+  <Project Path="AirportDomain.Tests/AirportDomain.Tests.csproj" />
+</Solution>

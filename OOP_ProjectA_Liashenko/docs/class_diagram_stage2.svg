@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2544" height="1472" viewBox="0 0 2544 1472" font-family="Liberation Serif, Times New Roman, serif"><rect width="100%" height="100%" fill="#fff"/>
+<rect x="30" y="30" width="362.296875" height="324" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="211.1484375" y="53" text-anchor="middle" font-size="17" font-weight="bold">Airport</text>
+<line x1="30" y1="66" x2="392.296875" y2="66" stroke="#000" stroke-width="1.2"/>
+<text x="40" y="88" font-size="16" xml:space="preserve">+ Name {get; set;}: string</text>
+<text x="40" y="110" font-size="16" xml:space="preserve">+ IataCode {get; set;}: string</text>
+<text x="40" y="132" font-size="16" xml:space="preserve">+ City {get; set;}: string</text>
+<text x="40" y="154" font-size="16" xml:space="preserve">+ Terminals {get;}: IReadOnlyList&lt;Terminal&gt;</text>
+<text x="40" y="176" font-size="16" xml:space="preserve">+ Flights {get;}: IReadOnlyList&lt;Flight&gt;</text>
+<line x1="30" y1="188" x2="392.296875" y2="188" stroke="#000" stroke-width="1.2"/>
+<text x="40" y="210" font-size="16" xml:space="preserve">+ Airport(name: string, iataCode: string, city: string)</text>
+<text x="40" y="232" font-size="16" xml:space="preserve">+ AddTerminal(name: string): Terminal</text>
+<text x="40" y="254" font-size="16" xml:space="preserve">+ AddFlight(flight: Flight): void</text>
+<text x="40" y="276" font-size="16" xml:space="preserve">+ FindFlight(flightNumber: string): Flight?</text>
+<text x="40" y="298" font-size="16" xml:space="preserve">+ GetDepartures(): List&lt;Flight&gt;</text>
+<text x="40" y="320" font-size="16" xml:space="preserve">+ GetArrivals(): List&lt;Flight&gt;</text>
+<text x="40" y="342" font-size="16" xml:space="preserve">+ GetTotalGateCount(): int</text>
+<rect x="30" y="424" width="270.796875" height="192" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="165.3984375" y="447" text-anchor="middle" font-size="17" font-weight="bold">Terminal</text>
+<line x1="30" y1="460" x2="300.796875" y2="460" stroke="#000" stroke-width="1.2"/>
+<text x="40" y="482" font-size="16" xml:space="preserve">+ Name {get; set;}: string</text>
+<text x="40" y="504" font-size="16" xml:space="preserve">+ Gates {get;}: IReadOnlyList&lt;Gate&gt;</text>
+<line x1="30" y1="516" x2="300.796875" y2="516" stroke="#000" stroke-width="1.2"/>
+<text x="40" y="538" font-size="16" xml:space="preserve">+ Terminal(name: string)</text>
+<text x="40" y="560" font-size="16" xml:space="preserve">+ AddGate(number: string): Gate</text>
+<text x="40" y="582" font-size="16" xml:space="preserve">+ GetGateCount(): int</text>
+<text x="40" y="604" font-size="16" xml:space="preserve">+ GetFreeGates(): List&lt;Gate&gt;</text>
+<rect x="30" y="686" width="206.046875" height="170" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="133.0234375" y="709" text-anchor="middle" font-size="17" font-weight="bold">Gate</text>
+<line x1="30" y1="722" x2="236.046875" y2="722" stroke="#000" stroke-width="1.2"/>
+<text x="40" y="744" font-size="16" xml:space="preserve">+ Number {get; set;}: string</text>
+<text x="40" y="766" font-size="16" xml:space="preserve">+ IsOccupied {get;}: bool</text>
+<line x1="30" y1="778" x2="236.046875" y2="778" stroke="#000" stroke-width="1.2"/>
+<text x="40" y="800" font-size="16" xml:space="preserve">+ Gate(number: string)</text>
+<text x="40" y="822" font-size="16" xml:space="preserve">+ Occupy(): void</text>
+<text x="40" y="844" font-size="16" xml:space="preserve">+ Release(): void</text>
+<rect x="2029.125" y="30" width="365.375" height="236" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="2211.8125" y="53" text-anchor="middle" font-size="17" font-weight="bold">Airline</text>
+<line x1="2029.125" y1="66" x2="2394.5" y2="66" stroke="#000" stroke-width="1.2"/>
+<text x="2039.125" y="88" font-size="16" xml:space="preserve">+ Name {get; set;}: string</text>
+<text x="2039.125" y="110" font-size="16" xml:space="preserve">+ Code {get; set;}: string</text>
+<text x="2039.125" y="132" font-size="16" xml:space="preserve">+ Fleet {get;}: IReadOnlyList&lt;Aircraft&gt;</text>
+<line x1="2029.125" y1="144" x2="2394.5" y2="144" stroke="#000" stroke-width="1.2"/>
+<text x="2039.125" y="166" font-size="16" xml:space="preserve">+ Airline(name: string, code: string)</text>
+<text x="2039.125" y="188" font-size="16" xml:space="preserve">+ AddAircraft(aircraft: Aircraft): void</text>
+<text x="2039.125" y="210" font-size="16" xml:space="preserve">+ RemoveAircraft(registrationNumber: string): bool</text>
+<text x="2039.125" y="232" font-size="16" xml:space="preserve">+ FindAircraft(registrationNumber: string): Aircraft?</text>
+<text x="2039.125" y="254" font-size="16" xml:space="preserve">+ GetTotalCapacity(): int</text>
+<rect x="1339.109375" y="30" width="449.421875" height="148" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="1563.8203125" y="53" text-anchor="middle" font-size="17" font-weight="bold">Aircraft</text>
+<line x1="1339.109375" y1="66" x2="1788.53125" y2="66" stroke="#000" stroke-width="1.2"/>
+<text x="1349.109375" y="88" font-size="16" xml:space="preserve">+ Model {get; set;}: string</text>
+<text x="1349.109375" y="110" font-size="16" xml:space="preserve">+ RegistrationNumber {get; set;}: string</text>
+<text x="1349.109375" y="132" font-size="16" xml:space="preserve">+ Capacity {get; set;}: int</text>
+<line x1="1339.109375" y1="144" x2="1788.53125" y2="144" stroke="#000" stroke-width="1.2"/>
+<text x="1349.109375" y="166" font-size="16" xml:space="preserve">+ Aircraft(model: string, registrationNumber: string, capacity: int)</text>
+<rect x="622.296875" y="30" width="526.8125" height="500" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="885.703125" y="53" text-anchor="middle" font-size="17" font-weight="bold">Flight</text>
+<line x1="622.296875" y1="66" x2="1149.109375" y2="66" stroke="#000" stroke-width="1.2"/>
+<text x="632.296875" y="88" font-size="16" xml:space="preserve">+ Number {get;}: string</text>
+<text x="632.296875" y="110" font-size="16" xml:space="preserve">+ Aircraft {get;}: Aircraft</text>
+<text x="632.296875" y="132" font-size="16" xml:space="preserve">+ Origin {get;}: Airport</text>
+<text x="632.296875" y="154" font-size="16" xml:space="preserve">+ Destination {get;}: Airport</text>
+<text x="632.296875" y="176" font-size="16" xml:space="preserve">+ DepartureTime {get;}: DateTime</text>
+<text x="632.296875" y="198" font-size="16" xml:space="preserve">+ ArrivalTime {get;}: DateTime</text>
+<text x="632.296875" y="220" font-size="16" xml:space="preserve">+ Status {get;}: FlightStatus</text>
+<text x="632.296875" y="242" font-size="16" xml:space="preserve">+ BasePrice {get; set;}: decimal</text>
+<text x="632.296875" y="264" font-size="16" xml:space="preserve">+ Crew {get;}: IReadOnlyList&lt;CrewMember&gt;</text>
+<text x="632.296875" y="286" font-size="16" xml:space="preserve">+ Tickets {get;}: IReadOnlyList&lt;Ticket&gt;</text>
+<line x1="622.296875" y1="298" x2="1149.109375" y2="298" stroke="#000" stroke-width="1.2"/>
+<text x="632.296875" y="320" font-size="16" xml:space="preserve">+ Flight(number: string, aircraft: Aircraft, origin: Airport, destination: Airport,</text>
+<text x="632.296875" y="342" font-size="16" xml:space="preserve">      departureTime: DateTime, arrivalTime: DateTime)</text>
+<text x="632.296875" y="364" font-size="16" xml:space="preserve">+ AddCrewMember(member: CrewMember): void</text>
+<text x="632.296875" y="386" font-size="16" xml:space="preserve">+ HasCaptain(): bool</text>
+<text x="632.296875" y="408" font-size="16" xml:space="preserve">+ GetDuration(): TimeSpan</text>
+<text x="632.296875" y="430" font-size="16" xml:space="preserve">+ ChangeStatus(newStatus: FlightStatus): void</text>
+<text x="632.296875" y="452" font-size="16" xml:space="preserve">+ Book(passenger: Passenger, seatClass: SeatClass): Ticket</text>
+<text x="632.296875" y="474" font-size="16" xml:space="preserve">+ CancelBooking(ticketNumber: string): bool</text>
+<text x="632.296875" y="496" font-size="16" xml:space="preserve">+ GetAvailableSeats(): int</text>
+<text x="632.296875" y="518" font-size="16" xml:space="preserve">+ PrintToDisplay(): void</text>
+<rect x="1339.109375" y="306" width="500.015625" height="258" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="1589.1171875" y="329" text-anchor="middle" font-size="17" font-weight="bold">CrewMember</text>
+<line x1="1339.109375" y1="342" x2="1839.125" y2="342" stroke="#000" stroke-width="1.2"/>
+<text x="1349.109375" y="364" font-size="16" xml:space="preserve">+ FirstName {get; set;}: string</text>
+<text x="1349.109375" y="386" font-size="16" xml:space="preserve">+ LastName {get; set;}: string</text>
+<text x="1349.109375" y="408" font-size="16" xml:space="preserve">+ BirthDate {get; set;}: DateTime</text>
+<text x="1349.109375" y="430" font-size="16" xml:space="preserve">+ Role {get; set;}: CrewRole</text>
+<text x="1349.109375" y="452" font-size="16" xml:space="preserve">+ LicenseNumber {get; set;}: string</text>
+<line x1="1339.109375" y1="464" x2="1839.125" y2="464" stroke="#000" stroke-width="1.2"/>
+<text x="1349.109375" y="486" font-size="16" xml:space="preserve">+ CrewMember(firstName: string, lastName: string, birthDate: DateTime,</text>
+<text x="1349.109375" y="508" font-size="16" xml:space="preserve">      role: CrewRole, licenseNumber: string)</text>
+<text x="1349.109375" y="530" font-size="16" xml:space="preserve">+ GetFullName(): string</text>
+<text x="1349.109375" y="552" font-size="16" xml:space="preserve">+ GetAge(): int</text>
+<rect x="1339.109375" y="634" width="465.265625" height="258" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="1571.7421875" y="657" text-anchor="middle" font-size="17" font-weight="bold">Ticket</text>
+<line x1="1339.109375" y1="670" x2="1804.375" y2="670" stroke="#000" stroke-width="1.2"/>
+<text x="1349.109375" y="692" font-size="16" xml:space="preserve">+ Number {get;}: string</text>
+<text x="1349.109375" y="714" font-size="16" xml:space="preserve">+ FlightNumber {get;}: string</text>
+<text x="1349.109375" y="736" font-size="16" xml:space="preserve">+ Passenger {get;}: Passenger</text>
+<text x="1349.109375" y="758" font-size="16" xml:space="preserve">+ SeatClass {get;}: SeatClass</text>
+<text x="1349.109375" y="780" font-size="16" xml:space="preserve">+ SeatNumber {get;}: int</text>
+<text x="1349.109375" y="802" font-size="16" xml:space="preserve">+ Price {get;}: decimal</text>
+<line x1="1339.109375" y1="814" x2="1804.375" y2="814" stroke="#000" stroke-width="1.2"/>
+<text x="1349.109375" y="836" font-size="16" xml:space="preserve">+ Ticket(number: string, flightNumber: string, passenger: Passenger,</text>
+<text x="1349.109375" y="858" font-size="16" xml:space="preserve">      seatClass: SeatClass, seatNumber: int, price: decimal)</text>
+<text x="1349.109375" y="880" font-size="16" xml:space="preserve">+ PrintToDisplay(): void</text>
+<rect x="2029.125" y="796" width="475.140625" height="324" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="2266.6953125" y="819" text-anchor="middle" font-size="17" font-weight="bold">Passenger</text>
+<line x1="2029.125" y1="832" x2="2504.265625" y2="832" stroke="#000" stroke-width="1.2"/>
+<text x="2039.125" y="854" font-size="16" xml:space="preserve">+ FirstName {get; set;}: string</text>
+<text x="2039.125" y="876" font-size="16" xml:space="preserve">+ LastName {get; set;}: string</text>
+<text x="2039.125" y="898" font-size="16" xml:space="preserve">+ BirthDate {get; set;}: DateTime</text>
+<text x="2039.125" y="920" font-size="16" xml:space="preserve">+ PassportNumber {get; set;}: string</text>
+<text x="2039.125" y="942" font-size="16" xml:space="preserve">+ Tickets {get;}: IReadOnlyList&lt;Ticket&gt;</text>
+<line x1="2029.125" y1="954" x2="2504.265625" y2="954" stroke="#000" stroke-width="1.2"/>
+<text x="2039.125" y="976" font-size="16" xml:space="preserve">+ Passenger(firstName: string, lastName: string, birthDate: DateTime,</text>
+<text x="2039.125" y="998" font-size="16" xml:space="preserve">      passportNumber: string)</text>
+<text x="2039.125" y="1020" font-size="16" xml:space="preserve">+ GetFullName(): string</text>
+<text x="2039.125" y="1042" font-size="16" xml:space="preserve">+ GetAge(): int</text>
+<text x="2039.125" y="1064" font-size="16" xml:space="preserve">+ AddTicket(ticket: Ticket): void</text>
+<text x="2039.125" y="1086" font-size="16" xml:space="preserve">+ RemoveTicket(ticketNumber: string): bool</text>
+<text x="2039.125" y="1108" font-size="16" xml:space="preserve">+ GetTotalSpent(): decimal</text>
+<rect x="2029.125" y="534" width="243.734375" height="192" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="2150.9921875" y="557" text-anchor="middle" font-size="16">«interface»</text>
+<text x="2150.9921875" y="579" text-anchor="middle" font-size="17" font-weight="bold">IPerson</text>
+<line x1="2029.125" y1="592" x2="2272.859375" y2="592" stroke="#000" stroke-width="1.2"/>
+<text x="2039.125" y="614" font-size="16" xml:space="preserve">+ FirstName {get; set;}: string</text>
+<text x="2039.125" y="636" font-size="16" xml:space="preserve">+ LastName {get; set;}: string</text>
+<text x="2039.125" y="658" font-size="16" xml:space="preserve">+ BirthDate {get; set;}: DateTime</text>
+<line x1="2029.125" y1="670" x2="2272.859375" y2="670" stroke="#000" stroke-width="1.2"/>
+<text x="2039.125" y="692" font-size="16" xml:space="preserve">+ GetFullName(): string</text>
+<text x="2039.125" y="714" font-size="16" xml:space="preserve">+ GetAge(): int</text>
+<rect x="1339.109375" y="1230" width="190" height="104" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="1434.109375" y="1253" text-anchor="middle" font-size="16">«interface»</text>
+<text x="1434.109375" y="1275" text-anchor="middle" font-size="17" font-weight="bold">IPrintable</text>
+<line x1="1339.109375" y1="1288" x2="1529.109375" y2="1288" stroke="#000" stroke-width="1.2"/>
+<line x1="1339.109375" y1="1300" x2="1529.109375" y2="1300" stroke="#000" stroke-width="1.2"/>
+<text x="1349.109375" y="1322" font-size="16" xml:space="preserve">+ PrintToDisplay(): void</text>
+<rect x="622.296875" y="1230" width="406.1875" height="148" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="825.390625" y="1253" text-anchor="middle" font-size="16">«interface»</text>
+<text x="825.390625" y="1275" text-anchor="middle" font-size="17" font-weight="bold">IBookable</text>
+<line x1="622.296875" y1="1288" x2="1028.484375" y2="1288" stroke="#000" stroke-width="1.2"/>
+<line x1="622.296875" y1="1300" x2="1028.484375" y2="1300" stroke="#000" stroke-width="1.2"/>
+<text x="632.296875" y="1322" font-size="16" xml:space="preserve">+ Book(passenger: Passenger, seatClass: SeatClass): Ticket</text>
+<text x="632.296875" y="1344" font-size="16" xml:space="preserve">+ CancelBooking(ticketNumber: string): bool</text>
+<text x="632.296875" y="1366" font-size="16" xml:space="preserve">+ GetAvailableSeats(): int</text>
+<rect x="30" y="1230" width="190" height="202" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="125.0" y="1253" text-anchor="middle" font-size="16">«enumeration»</text>
+<text x="125.0" y="1275" text-anchor="middle" font-size="17" font-weight="bold">FlightStatus</text>
+<line x1="30" y1="1288" x2="220" y2="1288" stroke="#000" stroke-width="1.2"/>
+<text x="40" y="1310" font-size="16" xml:space="preserve">Scheduled</text>
+<text x="40" y="1332" font-size="16" xml:space="preserve">Boarding</text>
+<text x="40" y="1354" font-size="16" xml:space="preserve">Departed</text>
+<text x="40" y="1376" font-size="16" xml:space="preserve">Arrived</text>
+<text x="40" y="1398" font-size="16" xml:space="preserve">Delayed</text>
+<text x="40" y="1420" font-size="16" xml:space="preserve">Cancelled</text>
+<rect x="2029.125" y="1230" width="190" height="136" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="2124.125" y="1253" text-anchor="middle" font-size="16">«enumeration»</text>
+<text x="2124.125" y="1275" text-anchor="middle" font-size="17" font-weight="bold">SeatClass</text>
+<line x1="2029.125" y1="1288" x2="2219.125" y2="1288" stroke="#000" stroke-width="1.2"/>
+<text x="2039.125" y="1310" font-size="16" xml:space="preserve">Economy</text>
+<text x="2039.125" y="1332" font-size="16" xml:space="preserve">Business</text>
+<text x="2039.125" y="1354" font-size="16" xml:space="preserve">First</text>
+<rect x="2029.125" y="306" width="190" height="158" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="2124.125" y="329" text-anchor="middle" font-size="16">«enumeration»</text>
+<text x="2124.125" y="351" text-anchor="middle" font-size="17" font-weight="bold">CrewRole</text>
+<line x1="2029.125" y1="364" x2="2219.125" y2="364" stroke="#000" stroke-width="1.2"/>
+<text x="2039.125" y="386" font-size="16" xml:space="preserve">Captain</text>
+<text x="2039.125" y="408" font-size="16" xml:space="preserve">FirstOfficer</text>
+<text x="2039.125" y="430" font-size="16" xml:space="preserve">FlightAttendant</text>
+<text x="2039.125" y="452" font-size="16" xml:space="preserve">Engineer</text>
+<polyline points="70.0,424.0 70.0,376.0" fill="none" stroke="#000" stroke-width="1.3"/><polygon points="70.0,354.0 76.5,365.0 70.0,376.0 63.5,365.0" fill="#000" stroke="#000" stroke-width="1.3"/>
+<text x="82.0" y="382.0" text-anchor="start" font-size="15">+ Terminals</text>
+<text x="58.0" y="372.0" text-anchor="end" font-size="15">1</text>
+<text x="64.0" y="416.0" text-anchor="end" font-size="15">0..*</text>
+<polyline points="70.0,686.0 70.0,638.0" fill="none" stroke="#000" stroke-width="1.3"/><polygon points="70.0,616.0 76.5,627.0 70.0,638.0 63.5,627.0" fill="#000" stroke="#000" stroke-width="1.3"/>
+<text x="82.0" y="644.0" text-anchor="start" font-size="15">+ Gates</text>
+<text x="58.0" y="634.0" text-anchor="end" font-size="15">1</text>
+<text x="64.0" y="678.0" text-anchor="end" font-size="15">0..*</text>
+<polyline points="622.3,101.3 414.3,101.3" fill="none" stroke="#000" stroke-width="1.3"/><polygon points="392.3,101.3 403.3,94.8 414.3,101.3 403.3,107.8" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<text x="507.3" y="94.3" text-anchor="middle" font-size="15">+ Flights</text>
+<text x="418.3" y="95.3" text-anchor="start" font-size="15">1</text>
+<text x="614.3" y="95.3" text-anchor="end" font-size="15">0..*</text>
+<polyline points="622.3,192.0 392.3,192.0" fill="none" stroke="#000" stroke-width="1.3"/><polyline points="407.3,185.0 392.3,192.0 407.3,199.0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="507.3" y="185.0" text-anchor="middle" font-size="15">+ Origin</text>
+<text x="418.3" y="186.0" text-anchor="start" font-size="15">1</text>
+<text x="614.3" y="186.0" text-anchor="end" font-size="15">0..*</text>
+<polyline points="622.3,282.7 392.3,282.7" fill="none" stroke="#000" stroke-width="1.3"/><polyline points="407.3,275.7 392.3,282.7 407.3,289.7" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="507.3" y="275.7" text-anchor="middle" font-size="15">+ Destination</text>
+<text x="418.3" y="276.7" text-anchor="start" font-size="15">1</text>
+<text x="614.3" y="276.7" text-anchor="end" font-size="15">0..*</text>
+<polyline points="1788.5,60.0 2007.1,60.0" fill="none" stroke="#000" stroke-width="1.3"/><polygon points="2029.1,60.0 2018.1,66.5 2007.1,60.0 2018.1,53.5" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<text x="1908.8" y="53.0" text-anchor="middle" font-size="15">+ Fleet</text>
+<text x="2003.1" y="54.0" text-anchor="end" font-size="15">1</text>
+<text x="1796.5" y="54.0" text-anchor="start" font-size="15">0..*</text>
+<polyline points="1339.1,60.0 1171.1,60.0" fill="none" stroke="#000" stroke-width="1.3"/><polygon points="1149.1,60.0 1160.1,53.5 1171.1,60.0 1160.1,66.5" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<text x="1244.1" y="53.0" text-anchor="middle" font-size="15">+ Aircraft</text>
+<text x="1175.1" y="54.0" text-anchor="start" font-size="15">0..*</text>
+<text x="1331.1" y="54.0" text-anchor="end" font-size="15">1</text>
+<polyline points="1339.1,336.0 1171.1,336.0" fill="none" stroke="#000" stroke-width="1.3"/><polygon points="1149.1,336.0 1160.1,329.5 1171.1,336.0 1160.1,342.5" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<text x="1244.1" y="329.0" text-anchor="middle" font-size="15">+ Crew</text>
+<text x="1175.1" y="330.0" text-anchor="start" font-size="15">1</text>
+<text x="1331.1" y="330.0" text-anchor="end" font-size="15">0..*</text>
+<polyline points="1339.1,664.0 1211.1,664.0 1211.1,510.0 1171.1,510.0" fill="none" stroke="#000" stroke-width="1.3"/><polygon points="1149.1,510.0 1160.1,503.5 1171.1,510.0 1160.1,516.5" fill="#000" stroke="#000" stroke-width="1.3"/>
+<text x="1275.1" y="657.0" text-anchor="middle" font-size="15">+ Tickets</text>
+<text x="1175.1" y="504.0" text-anchor="start" font-size="15">1</text>
+<text x="1331.1" y="658.0" text-anchor="end" font-size="15">0..*</text>
+<polyline points="1804.4,824.0 2029.1,824.0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="1916.8" y="817.0" text-anchor="middle" font-size="15">+ Tickets</text>
+<text x="1916.8" y="841.0" text-anchor="middle" font-size="15">+ Passenger</text>
+<text x="1812.4" y="818.0" text-anchor="start" font-size="15">0..*</text>
+<text x="2021.1" y="818.0" text-anchor="end" font-size="15">1</text>
+<polyline points="1839.1,538.0 1924.6,538.0 1924.6,562.0 2012.1,562.0" fill="none" stroke="#000" stroke-width="1.3" stroke-dasharray="7,5"/><polygon points="2029.1,562.0 2012.1,571.0 2012.1,553.0" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<polyline points="2266.7,796.0 2266.7,743.0" fill="none" stroke="#000" stroke-width="1.3" stroke-dasharray="7,5"/><polygon points="2266.7,726.0 2275.7,743.0 2257.7,743.0" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<polyline points="1839.1,336.0 2029.1,336.0" fill="none" stroke="#000" stroke-width="1.3" stroke-dasharray="7,5"/><polyline points="2014.1,343.0 2029.1,336.0 2014.1,329.0" fill="none" stroke="#000" stroke-width="1.3"/>
+<polyline points="652.3,530.0 652.3,1194.0 125.0,1194.0 125.0,1230.0" fill="none" stroke="#000" stroke-width="1.3" stroke-dasharray="7,5"/><polyline points="118.0,1215.0 125.0,1230.0 132.0,1215.0" fill="none" stroke="#000" stroke-width="1.3"/>
+<polyline points="825.4,530.0 825.4,1213.0" fill="none" stroke="#000" stroke-width="1.3" stroke-dasharray="7,5"/><polygon points="825.4,1230.0 816.4,1213.0 834.4,1213.0" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<polyline points="1119.1,530.0 1119.1,1208.0 1369.1,1208.0 1369.1,1213.0" fill="none" stroke="#000" stroke-width="1.3" stroke-dasharray="7,5"/><polygon points="1369.1,1230.0 1360.1,1213.0 1378.1,1213.0" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<polyline points="1464.1,892.0 1464.1,1213.0" fill="none" stroke="#000" stroke-width="1.3" stroke-dasharray="7,5"/><polygon points="1464.1,1230.0 1455.1,1213.0 1473.1,1213.0" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<polyline points="1774.4,892.0 1774.4,1188.0 2124.1,1188.0 2124.1,1230.0" fill="none" stroke="#000" stroke-width="1.3" stroke-dasharray="7,5"/><polyline points="2117.1,1215.0 2124.1,1230.0 2131.1,1215.0" fill="none" stroke="#000" stroke-width="1.3"/>
+</svg>
